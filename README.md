@@ -4,8 +4,8 @@
 
 <p align="center">
   <!-- ✏️ cambiá TU-USUARIO y TU-MAIL por los tuyos -->
-  <a href="https://www.linkedin.com/in/TU-USUARIO/"><img src="https://img.shields.io/badge/linkedin-saludame-b87542?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=635144" alt="LinkedIn" /></a>
-  <a href="mailto:TU-MAIL@gmail.com"><img src="https://img.shields.io/badge/mail-escribime-b8756a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=635144" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/iarabueno/"><img src="https://img.shields.io/badge/linkedin-saludame-b87542?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=635144" alt="LinkedIn" /></a>
+  <a href="mailto:iara.lourdes12.bueno@gmail.com"><img src="https://img.shields.io/badge/mail-escribime-b8756a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=635144" alt="Email" /></a>
   <a href="https://open.spotify.com/user/iarabuen0"><img src="https://img.shields.io/badge/spotify-qué%20escucho-52adb8?style=for-the-badge&logo=spotify&logoColor=white&labelColor=635144" alt="Spotify" /></a>
 </p>
 
@@ -15,7 +15,9 @@
 
 ### ✿ sobre mí
 
-🎓 Estudio en la **Universidad de Palermo**, Buenos Aires.
+꩜ Estudio en la **Universidad de Palermo**, Buenos Aires.
+꩜ Mis bandas favoritas son My Chemical Romance, The Beatles, The 1975 y Los Piojos
+꩜ Mis peliculas favoritas son Top Gun, Close, Little Women y AfterSun
 
 ### ✿ herramientas
 
@@ -25,10 +27,8 @@
   <img src="https://img.shields.io/badge/PL%2FSQL-b87542?style=for-the-badge" alt="PL/SQL" />
   <img src="https://img.shields.io/badge/SQL-b8756a?style=for-the-badge" alt="SQL" />
   <img src="https://img.shields.io/badge/Neo4j-b8756a?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
-  <img src="https://img.shields.io/badge/Make-4c74b8?style=for-the-badge&logo=make&logoColor=white" alt="Make" />
   <img src="https://img.shields.io/badge/Git-4c74b8?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Photoshop-52adb8?style=for-the-badge" alt="Photoshop" />
-  <img src="https://img.shields.io/badge/Illustrator-52adb8?style=for-the-badge" alt="Illustrator" />
+  
 </p>
 
 <br clear="left" />
