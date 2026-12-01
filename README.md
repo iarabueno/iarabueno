@@ -44,5 +44,5 @@
 </picture>
 
 <p align="center">
-  <sub>hecho con muito ♡ · ✿ ☮ ✿</sub>
+  <sub>hecho con muito ♡ </sub>
 </p>
