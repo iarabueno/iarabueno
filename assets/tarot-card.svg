@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="430" viewBox="0 0 260 430" role="img" aria-label="carta de tarot: XXII, La Programadora">
+  <style>
+    svg { --paper:#f8efe3; --paper2:#efdcc6; --ink:#635144; --main:#b87542; --rose:#b8756a; --blue:#4c74b8; --teal:#52adb8; }
+    .p1 { stop-color: var(--paper) } .p2 { stop-color: var(--paper2) }
+    .g1 { stop-color: var(--main) } .g2 { stop-color: var(--rose) }
+    .f-ink { fill: var(--ink) } .f-main { fill: var(--main) } .f-rose { fill: var(--rose) }
+    .f-teal { fill: var(--teal) } .f-blue { fill: var(--blue) } .f-paper { fill: var(--paper) }
+    .s-ink { stroke: var(--ink) } .s-main { stroke: var(--main) } .s-rose { stroke: var(--rose) }
+
+    .tw { animation: tw 3s ease-in-out infinite; }
+    .a { animation-delay: .7s } .b { animation-delay: 1.5s } .c { animation-delay: 2.2s }
+    @keyframes tw { 0%,100% { opacity: .25 } 50% { opacity: 1 } }
+    .rays { animation: spin 40s linear infinite; transform-origin: 130px 196px; }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    .iris { animation: look 6s ease-in-out infinite; }
+    @keyframes look { 0%,40%,100% { transform: translateX(0) } 50%,65% { transform: translateX(5px) } 75%,90% { transform: translateX(-5px) } }
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    .mono { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="p1"/><stop offset="1" class="p2"/></linearGradient>
+    <linearGradient id="db" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="g1"/><stop offset="1" class="g2"/></linearGradient>
+    <path id="spark" d="M0,-8 C1,-2 2,-1 8,0 C2,1 1,2 0,8 C-1,2 -2,1 -8,0 C-2,-1 -1,-2 0,-8 Z"/>
+    <path id="heart" d="M0,4 C-6,-1 -6,-6 -3,-6 C-1.5,-6 0,-4.5 0,-3.5 C0,-4.5 1.5,-6 3,-6 C6,-6 6,-1 0,4 Z"/>
+  </defs>
+
+  <!-- card -->
+  <rect x="2" y="2" width="256" height="426" rx="16" fill="url(#bg)" class="s-ink" stroke-width="2"/>
+  <rect x="14" y="14" width="232" height="402" rx="10" fill="none" class="s-main" stroke-width="1.5"/>
+  <rect x="19" y="19" width="222" height="392" rx="8" fill="none" class="s-rose" stroke-opacity=".6" stroke-dasharray="1 5" stroke-linecap="round"/>
+
+  <g class="f-rose">
+    <use href="#heart" transform="translate(30 32)"/><use href="#heart" transform="translate(230 32)"/>
+    <use href="#heart" transform="translate(30 400)"/><use href="#heart" transform="translate(230 400)"/>
+  </g>
+
+  <text x="130" y="56" text-anchor="middle" class="serif f-ink" font-size="24" letter-spacing="4">XXII</text>
+  <text x="130" y="74" text-anchor="middle" class="mono f-main" font-size="9" letter-spacing="1.5">el arcano olvidado</text>
+
+  <!-- sun rays -->
+  <g class="rays s-main" stroke-opacity=".55" stroke-width="2" stroke-linecap="round">
+    <line x1="130" y1="106" x2="130" y2="124"/><line x1="130" y1="268" x2="130" y2="286"/>
+    <line x1="40" y1="196" x2="58" y2="196"/><line x1="202" y1="196" x2="220" y2="196"/>
+    <line x1="66" y1="132" x2="79" y2="145"/><line x1="181" y1="247" x2="194" y2="260"/>
+    <line x1="194" y1="132" x2="181" y2="145"/><line x1="79" y1="247" x2="66" y2="260"/>
+  </g>
+
+  <!-- little sun on top -->
+  <circle cx="130" cy="118" r="12" class="f-main s-ink" stroke-width="1.5"/>
+
+  <!-- the all-seeing database -->
+  <path d="M86,160 L86,232 A44,13 0 0 0 174,232 L174,160 Z" fill="url(#db)" class="s-ink" stroke-width="1.5"/>
+  <ellipse cx="130" cy="160" rx="44" ry="13" class="f-paper s-ink" stroke-width="1.5"/>
+  <path d="M86,184 A44,13 0 0 0 174,184" fill="none" class="s-ink" stroke-opacity=".4" stroke-width="2"/>
+  <path d="M86,208 A44,13 0 0 0 174,208" fill="none" class="s-ink" stroke-opacity=".4" stroke-width="2"/>
+  <path d="M104,200 Q130,180 156,200 Q130,220 104,200 Z" class="f-paper s-ink" stroke-width="2"/>
+  <g class="iris"><circle cx="130" cy="200" r="8" class="f-blue"/><circle cx="130" cy="200" r="4" class="f-ink"/><circle cx="132.5" cy="197" r="2" fill="#fff"/></g>
+  <g class="s-ink" stroke-width="1.6" stroke-linecap="round">
+    <line x1="112" y1="190" x2="109" y2="185"/><line x1="121" y1="186" x2="120" y2="180"/>
+    <line x1="139" y1="186" x2="140" y2="180"/><line x1="148" y1="190" x2="151" y2="185"/>
+  </g>
+
+  <use href="#spark" class="f-teal tw" transform="translate(62 116)"/>
+  <use href="#spark" class="f-rose tw a" transform="translate(200 120) scale(.7)"/>
+  <use href="#spark" class="f-blue tw b" transform="translate(56 266) scale(.6)"/>
+  <use href="#spark" class="f-main tw c" transform="translate(204 262) scale(.9)"/>
+
+  <!-- banner -->
+  <path d="M38,300 L222,300 L212,316 L222,332 L38,332 L48,316 Z" class="f-teal s-ink" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="130" y="322" text-anchor="middle" class="serif f-paper" font-weight="700" font-size="13" letter-spacing="1" textLength="150" lengthAdjust="spacingAndGlyphs">LA PROGRAMADORA</text>
+
+  <g class="mono f-ink" font-size="10">
+    <text x="130" y="356" text-anchor="middle"><tspan class="f-main">izquierda</tspan> · tests en verde</text>
+    <text x="130" y="374" text-anchor="middle"><tspan class="f-rose">invertida</tspan> · ORA-00942</text>
+  </g>
+</svg>

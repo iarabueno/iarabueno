@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="40" viewBox="0 0 1000 40" role="img" aria-label="divisor">
+  <defs>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="940" y2="0">
+      <stop offset="0" stop-color="#b87542" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#b87542" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#b87542" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .spin { animation: spin 12s linear infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes spin { to { transform: rotate(360deg) } }
+  </style>
+  <line x1="60" y1="20" x2="460" y2="20" stroke="url(#fade)" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+  <line x1="540" y1="20" x2="940" y2="20" stroke="url(#fade)" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+  <circle cx="478" cy="20" r="4" fill="#52adb8"/>
+  <g transform="translate(500 20) scale(.8)">
+    <g class="spin">
+      <g fill="#fffaf3" stroke="#635144" stroke-width="1.2">
+        <ellipse cx="0" cy="-11" rx="5" ry="9"/><ellipse cx="0" cy="-11" rx="5" ry="9" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-11" rx="5" ry="9" transform="rotate(90)"/><ellipse cx="0" cy="-11" rx="5" ry="9" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-11" rx="5" ry="9" transform="rotate(180)"/><ellipse cx="0" cy="-11" rx="5" ry="9" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-11" rx="5" ry="9" transform="rotate(270)"/><ellipse cx="0" cy="-11" rx="5" ry="9" transform="rotate(315)"/>
+      </g>
+      <circle r="6.5" fill="#b87542" stroke="#635144" stroke-width="1.2"/>
+    </g>
+  </g>
+  <circle cx="522" cy="20" r="4" fill="#4c74b8"/>
+</svg>
