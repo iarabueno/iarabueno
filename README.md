@@ -9,7 +9,7 @@
   
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<!-- <img src="assets/divider.svg" width="100%" alt="" /> -->
 
 <img src="assets/tarot-card.svg" align="left" width="200" hspace="12" alt="Carta de tarot: XXII, La Programadora" />
 
@@ -35,7 +35,7 @@
 
 <br clear="left" />
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<!-- <img src="assets/divider.svg" width="100%" alt="" /> -->
 
 <!-- se genera solo con .github/workflows/snake.yml -->
 <picture>
