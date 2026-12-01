@@ -6,7 +6,7 @@
   <!-- ✏️ cambiá TU-USUARIO y TU-MAIL por los tuyos -->
   <a href="https://www.linkedin.com/in/iarabueno/"><img src="https://img.shields.io/badge/linkedin-saludame-b87542?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=635144" alt="LinkedIn" /></a>
   <a href="mailto:iara.lourdes12.bueno@gmail.com"><img src="https://img.shields.io/badge/mail-escribime-b8756a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=635144" alt="Email" /></a>
-  <a href="https://open.spotify.com/user/iarabuen0"><img src="https://img.shields.io/badge/spotify-qué%20escucho-52adb8?style=for-the-badge&logo=spotify&logoColor=white&labelColor=635144" alt="Spotify" /></a>
+  
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
