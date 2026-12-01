@@ -16,8 +16,10 @@
 ### ✿ sobre mí
 
 ꩜ Estudio en la **Universidad de Palermo**, Buenos Aires.
-꩜ Mis bandas favoritas son My Chemical Romance, The Beatles, The 1975 y Los Piojos
-꩜ Mis peliculas favoritas son Top Gun, Close, Little Women y AfterSun
+
+꩜ Mis bandas favoritas son My Chemical Romance, The Beatles, The 1975 y Los Piojos.
+
+꩜ Mis peliculas favoritas son Top Gun, Close, Little Women y AfterSun.
 
 ### ✿ herramientas
 
