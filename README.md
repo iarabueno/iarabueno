@@ -42,5 +42,5 @@
 </picture>
 
 <p align="center">
-  <sub>hecho con ♡ y demasiado mate · ✿ ☮ ✿</sub>
+  <sub>hecho con muito ♡ · ✿ ☮ ✿</sub>
 </p>
