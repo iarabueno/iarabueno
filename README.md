@@ -13,7 +13,7 @@
 
 <img src="assets/tarot-card.svg" align="left" width="200" hspace="12" alt="Carta de tarot: XXII, La Programadora" />
 
-### ✿ sobre mí
+### ✮ sobre mí ˙𐃷˙
 
 ꩜ Estudio en la **Universidad de Palermo**, Buenos Aires.
 
@@ -21,7 +21,7 @@
 
 ꩜ Mis peliculas favoritas son Top Gun, Close, Little Women y AfterSun.
 
-### ✿ herramientas
+### ✮ herramientas (ᵕ—ᴗ—)
 
 <!-- ✏️ sumá o sacá lo que uses de verdad -->
 <p>
